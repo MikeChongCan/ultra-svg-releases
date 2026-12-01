@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>UltraSVG</title>
+    <link>https://raw.githubusercontent.com/MikeChongCan/ultra-svg-releases/main/appcast.xml</link>
+    <description>UltraSVG updates</description>
+    <language>en</language>
+    <item>
+      <title>Version 0.1.0</title>
+      <pubDate>Tue, 01 Dec 2026 16:26:14 GMT</pubDate>
+      <sparkle:version>1</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/MikeChongCan/ultra-svg-releases/releases/tag/v0.1.0</link>
+      <description><![CDATA[
+<p>First public release of UltraSVG.</p>
+<ul>
+<li>Turn an image into editable SVG code on your Mac. The baidu/Unlimited-SVG model runs on-device with MLX on Apple Silicon. Nothing leaves your Mac.</li>
+<li>Drop an image or open one, press Convert, see the SVG code while it is written and a preview when it is done. Save or copy the SVG.</li>
+<li>On the first launch, the app downloads the model weights (4-bit, about 2.7 GB, recommended; 8-bit and bf16 are also available). Downloads continue after a stop and each file is checked with SHA-256.</li>
+<li>Settings: switch the model size, check, download again or delete weights.</li>
+<li>Automatic updates (Sparkle). Use UltraSVG &gt; Check for Updates... or turn automatic checks on or off in Settings.</li>
+</ul>
+<p>Requirements: a Mac with Apple Silicon, macOS 15 or later, about 6 GB of free memory.</p>
+      ]]></description>
+      <enclosure url="https://github.com/MikeChongCan/ultra-svg-releases/releases/download/v0.1.0/UltraSVG-0.1.0.zip" length="11265130" type="application/octet-stream" sparkle:edSignature="6kdjntUiMFgjgj0ULw678tEMJXDKCJ4Nrys0Wi6390f0L2y4CNPOAtjA9dZx08Nx0vv2fHQd0KZZMLq/zmm9AQ=="/>
+    </item>
+  </channel>
+</rss>
