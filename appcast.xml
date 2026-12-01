@@ -6,6 +6,30 @@
     <description>UltraSVG updates</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.1</title>
+      <pubDate>Tue, 01 Dec 2026 17:53:08 GMT</pubDate>
+      <sparkle:version>2</sparkle:version>
+      <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/MikeChongCan/ultra-svg-releases/releases/tag/v0.1.1</link>
+      <description><![CDATA[
+<p>A new, native design for UltraSVG, made for macOS 26 and Liquid Glass.</p>
+<ul>
+<li>New look. One calm circle in the middle of the window shows each step: drop an image, convert, and see the result. While the SVG is written, you see the token count and speed, the newest lines of code and a live preview.</li>
+<li>The result shows the picture and the SVG code side by side, with zoom, Actual Size, and the number of elements, the file size and the time.</li>
+<li>New sidebar: Convert, History and Models.</li>
+<li>History keeps your recent conversions. Open one again, show it in Finder or delete it.</li>
+<li>Models shows each model size, what is on disk and which one is in use. Download, check, download again or delete from there or from Settings.</li>
+<li>New first-launch steps: pick a model size and watch the download on the same ring. You can pause and resume the download.</li>
+<li>Keyboard: Command-O open, Return or Command-Return convert, Esc stop, Command-S save, Shift-Command-C copy the SVG.</li>
+<li>Better support for Reduce Motion, Reduce Transparency, Increase Contrast and VoiceOver.</li>
+<li>New app icon.</li>
+</ul>
+<p>Requirements: a Mac with Apple Silicon, macOS 26 or later, about 6 GB of free memory. UltraSVG 0.1.0 stays available for macOS 15; on macOS 15 the update does not show.</p>
+      ]]></description>
+      <enclosure url="https://github.com/MikeChongCan/ultra-svg-releases/releases/download/v0.1.1/UltraSVG-0.1.1-2.zip" length="11680995" type="application/octet-stream" sparkle:edSignature="8SHEZ7Dyrf3LTIuMoxlA616SB5I5F7+OtzmoUPqG0FKro4DCLAPmX7Z5cHR1nl+UHSDUGuqim2kChHt7t7IBDA=="/>
+    </item>
+    <item>
       <title>Version 0.1.0</title>
       <pubDate>Tue, 01 Dec 2026 16:26:14 GMT</pubDate>
       <sparkle:version>1</sparkle:version>

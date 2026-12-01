@@ -20,7 +20,7 @@ notarized by Apple. It updates itself with [Sparkle](https://sparkle-project.org
 ## Requirements
 
 - A Mac with Apple Silicon (M1 or later).
-- macOS 15 or later.
+- macOS 26 or later.
 - About 5 to 6 GB of free memory while it converts (peak about 5.3 GB with the 4-bit weights).
 - Disk space for the model weights. The app downloads them on the first launch:
   4-bit (default, recommended) about 2.7 GB. 8-bit and bf16 are larger and optional.
