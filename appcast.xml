@@ -6,6 +6,26 @@
     <description>UltraSVG updates</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.2</title>
+      <pubDate>Wed, 02 Dec 2026 20:42:39 GMT</pubDate>
+      <sparkle:version>3</sparkle:version>
+      <sparkle:shortVersionString>0.1.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <link>https://github.com/MikeChongCan/ultra-svg-releases/releases/tag/v0.1.2</link>
+      <description><![CDATA[
+<p>Fixes from testing 0.1.1, and an option to share anonymous usage data.</p>
+<ul>
+<li>Command-W closes the window again: the main window, Settings and About. File &gt; Close is back.</li>
+<li>The &quot;Drop an image here&quot; tooltip shows only on the empty drop area. It no longer stays on top of your image.</li>
+<li>VoiceOver no longer reads decorative icons (for example &quot;Show, image&quot; or &quot;Embed Code&quot;). Card titles are headings, and the zoom value has a label.</li>
+<li>The View menu no longer shows &quot;Show Tab Bar&quot; and &quot;Show All Tabs&quot;. UltraSVG has one window.</li>
+<li>New: Settings &gt; Privacy &gt; Share anonymous usage data (on by default). It sends anonymous counts of launches and conversions, the app and macOS version, the image type and a size range, with a random ID. Never file names, images or SVG code. Turn it off at any time. Your images are still converted only on this Mac.</li>
+</ul>
+<p>Requirements: a Mac with Apple Silicon, macOS 26 or later, about 6 GB of free memory.</p>
+      ]]></description>
+      <enclosure url="https://github.com/MikeChongCan/ultra-svg-releases/releases/download/v0.1.2/UltraSVG-0.1.2-3.zip" length="11709921" type="application/octet-stream" sparkle:edSignature="i81v64ftWdLOY+OOJPerDc3k14EmJsBI7rlFUighgNfj+7SV3Q5Pej3cHCMr2zW0ZCTG2CbIPbfBqa/gno7nDg=="/>
+    </item>
+    <item>
       <title>Version 0.1.1</title>
       <pubDate>Tue, 01 Dec 2026 17:53:08 GMT</pubDate>
       <sparkle:version>2</sparkle:version>
