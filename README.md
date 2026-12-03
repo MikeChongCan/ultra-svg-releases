@@ -35,7 +35,9 @@ update feed `appcast.xml`. The source code repository is private.
 
 ## License
 
-UltraSVG is MIT licensed.
+UltraSVG is free to download and use. It is not open source; its source code is not public.
+
+Third-party components and their licenses:
 
 - Model: [Unlimited-SVG](https://huggingface.co/baidu/Unlimited-SVG), Copyright (c) 2026 Baidu,
   MIT License.
